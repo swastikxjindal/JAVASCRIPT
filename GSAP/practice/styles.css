@@ -1,0 +1,24 @@
+/* #box{
+    height: 300px;
+    width: 300px;
+    background-color: azure;
+} */
+ 
+
+#box1{
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+}
+
+#box2{
+    width: 200px;
+    height: 200px;
+    background-color: lightcoral;
+}
+
+#box3{  
+    width: 200px;
+    height: 200px;
+    background-color: lightgreen;
+}

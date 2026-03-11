@@ -1,0 +1,22 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+#tabs{
+    display: flex;
+    gap: 20px;
+}
+.tab{
+    padding: 12px 22px;
+    background-color: rgb(152, 152, 152);
+    border: 2ox solid black;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+h3{
+    display: none;
+    padding-top: 20px;
+    width: 50%;
+
+}
